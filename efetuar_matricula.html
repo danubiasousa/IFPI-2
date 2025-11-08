@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    <link rel="stylesheet" href="ifpi.css">
+    <title>IFPI</title>
+</head>
+
+<body>
+    <header>
+        <ul>
+            <li><a href="efetuar_matricula.html">Efetuar Matrícula</a></li>
+            <li><a href="como_ingressar.html">Como Ingressar</a></li>
+            <li class="dropdown">
+                <a class="dropbtn">Cursos</a>
+                <div class="dropdown-content">
+                    <a href="curso_informatica.html">Informática</a>
+                    <a href="curso_administracao.html">Administração</a>
+                    <a href="curso_agropecuaria.html">Agropecuária</a>
+                    <a href="curso_mineracao.html">Mineração</a>
+                </div>
+            </li>
+            <li><a href="indexx.html">Início</a></li>
+        </ul>
+    </header>
+    <main>
+        <div class="container">
+                <section class="matricula-box" id="matricula">
+                    <h3>Matrícula de Alunos</h3>
+                    <form class="matricula-form" action="#" method="post" novalidate>
+                        <div class="field">
+                            <label for="nome">Nome:</label>
+                            <input id="nome" name="nome" type="text" placeholder="Digite seu nome">
+                        </div>
+                        <div class="field">
+                            <label for="email">E-mail:</label>
+                            <input id="email" name="email" type="email">
+                        </div>
+                        <div class="field">
+                            <label for="nascimento">Data de nascimento:</label>
+                            <input id="nascimento" name="nascimento" type="date">
+                        </div>
+                        <div class="field">
+                            <label for="senha">Senha:</label>
+                            <input id="senha" name="senha" type="password">
+                        </div>
+                        <div class="field actions">
+                            <button type="submit" class="btn-confirm">Corfirmar</button>
+                    </form>
+                </section>
+            <div class="right">
+                <img src="logo-ifpi.png" alt="Logo IFPI">
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="left">
+                <h3>Endereço</h3>
+                <p>IFPI - Paulistana</p>
+                <p>Rodovia BR 407, km 5, s/n</p>
+                <p>Paulistana - PI, 64750-000</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
